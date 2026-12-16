@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="224" viewBox="0 0 1080 224">
+  <title>Adel Alhaddadin — Backend and product engineering</title>
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#101c2b" opacity=".28"/>
+    </pattern>
+    <clipPath id="card"><rect width="1080" height="224" rx="18"/></clipPath>
+    <clipPath id="panel"><path d="M747 0H1080V224H663Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1080" height="224" fill="#101c2b"/>
+    <g font-family="Arial,sans-serif">
+      <text x="44" y="113" font-size="65" font-weight="700" fill="#f8fbff" letter-spacing="-2">Adel Alhaddadin</text>
+      <text x="47" y="164" font-size="29" fill="#bcd1e6">Backend and product engineering</text>
+    </g>
+    <path d="M47 47H83 M93 47H109 M119 47H129" stroke="#45e2bd" stroke-width="7"/>
+    <path d="M707 0H727L643 224H623Z" fill="#94a7ff"/>
+    <g clip-path="url(#panel)">
+      <rect x="645" width="435" height="224" fill="#45e2bd"/>
+      <rect x="645" width="435" height="224" fill="url(#dots)"/>
+      <circle cx="990" cy="133" r="95" fill="#ff9865" stroke="#101c2b" stroke-width="6"/>
+      <path d="M655 210H690V166H747V143H785V202H819V178H860V138H910V161H970V181H1020V133H1090V225H655Z" fill="#101c2b"/>
+      <path d="M840 155L811 201L814 151Q755 149 762 108L772 63Q776 34 815 34H943Q987 34 978 74L968 123Q960 155 924 155Z" fill="#101c2b"/>
+      <path d="M834 142L808 178L810 142Q752 141 759 101L768 56Q773 27 811 27H939Q982 27 974 67L964 111Q957 142 920 142Z" fill="#f8fbff" stroke="#101c2b" stroke-width="7"/>
+      <path d="M832 63L802 84L826 104M877 56L852 114M907 63L931 84L900 104" fill="none" stroke="#101c2b" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M985 52L1025 17M991 67L1054 47M994 80L1030 83" stroke="#101c2b" stroke-width="6"/>
+      <path d="M712 184H724M752 161H770M883 178H897M928 185H946M1041 156H1060" stroke="#45e2bd" stroke-width="6"/>
+    </g>
+  </g>
+</svg>
